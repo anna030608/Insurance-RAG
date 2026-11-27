@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+langchain-huggingface
+chromadb
+openai
+pandas
+streamlit
+python-dotenv

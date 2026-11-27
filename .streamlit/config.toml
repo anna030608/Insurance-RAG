@@ -1,0 +1,15 @@
+[theme]                                                     # 앱 전체 테마 설정 시작
+base="light"                                                # 기본 테마를 밝은 화면으로 고정, dark로 바꾸면 전체 분위기가 즉시 바뀜
+primaryColor="#355C7D"                                      # 버튼, 포커스, 선택 강조색, 가장 먼저 바꿔볼 메인 브랜드 컬러
+backgroundColor="#F8FAFC"                                   # 메인 본문 배경색, 화면 전체 인상을 좌우함
+secondaryBackgroundColor="#EAF0F6"                          # 사이드바·입력영역·보조 박스 배경색
+textColor="#1F2937"                                         # 본문 기본 글자색, 가독성을 위해 너무 연하지 않게 유지
+linkColor="#355C7D"                                         # 링크 계열 강조색, primaryColor와 유사 계열 권장
+codeBackgroundColor="#EEF4F8"                               # 코드 블록/강조 영역 배경색
+font="sans serif"                                           # 기본 폰트 계열, 특별한 이유 없으면 sans serif 유지
+
+[client]                                                    # 브라우저 동작 관련 설정
+showSidebarNavigation=false                                 # 멀티페이지 내비게이션 표시 억제, 단일 MVP 앱이면 보통 false가 깔끔함
+
+[server]                                                    # 서버 동작 관련 설정
+runOnSave=true                                              # 파일 저장 시 자동 재실행, UI 수정 반복 작업 속도 향상

@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+chroma_insurance_rag/
+*.pdf
+insurance_chunks*.json
